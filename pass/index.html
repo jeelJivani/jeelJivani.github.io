@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeel Jivani · Boarding pass</title>
+<meta name="claude:search" content="A personal contact card designed as an airline boarding pass. It shows a data and backend developer's role, an aviation data project result, and buttons to open the portfolio, the project on GitHub, call, or copy the contact details. Sky-blue background with a white ticket and orange accents, like a flight boarding pass or digital business card.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--sky:light-dark(#4fb3e8,#0b1726);--pass:light-dark(#ffffff,#13243a);--ink:light-dark(#10223a,#e8f1fa);--soft:light-dark(#5a6b80,#9fb3c8);--line:light-dark(#d6e3ee,#2a3f58);--or:#ff7a1a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100vh;background:var(--sky);color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif;display:flex;align-items:center;justify-content:center;padding:32px 16px;overflow-x:clip}
+h1,h2,.big{font-family:Outfit,Arial,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.pass{width:100%;max-width:720px;background:var(--pass);border-radius:24px;box-shadow:0 24px 60px rgba(8,30,60,.25);overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;background:var(--ink);color:var(--pass)}
+.top b{font-family:Outfit,Arial,sans-serif;font-size:18px;letter-spacing:.02em}
+.top span{font-size:14px;opacity:.85}
+.main{padding:28px}
+.route{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;margin-bottom:24px}
+.big{font-size:48px;font-weight:700;line-height:1.05;margin:0}
+.city{font-size:14px;color:var(--soft);margin:0}
+.plane{color:var(--or);font-size:28px;text-align:center}
+.plane svg{width:44px;height:44px;animation:fly 3s ease-in-out infinite}
+@keyframes fly{50%{transform:translateX(6px) rotate(3deg)}}
+.right{text-align:right}
+h1{font-size:34px;line-height:1.05;margin:0 0 4px}
+.role{color:var(--soft);margin:0 0 20px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:16px 0;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+.grid p{margin:0}.lbl{font-size:13px;color:var(--soft)}.val{font-weight:600}
+.cargo{margin:20px 0 0;padding:16px 18px;border-radius:14px;background:light-dark(#fff3ea,#2a2017);border:1px solid light-dark(#ffd2b0,#5a3a20)}
+.cargo b{color:var(--or)}
+@media(max-width:560px){.big{font-size:36px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:28px}}
+</style>
+<main class="pass">
+<div class="top"><b>JJ 2026 · Boarding pass</b><span>Gate: your inbox</span></div>
+<div class="main">
+<div class="route">
+<div><p class="big">APP</p><p class="city">Application received</p></div>
+<div class="plane" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg></div>
+<div class="right"><p class="big">INT</p><p class="city">Interview, hopefully</p></div>
+</div>
+<p class="lbl">Passenger</p>
+<h1>Jeel Jivani</h1>
+<p class="role">Data &amp; backend developer · M.Sc. Big Data &amp; Business Analytics, FOM Munich</p>
+<div class="grid">
+<div><p class="lbl">Base</p><p class="val">Munich Airport (MUC)</p></div>
+<div><p class="lbl">Seat class</p><p class="val">Working student</p></div>
+<div><p class="lbl">Cleared for</p><p class="val">Aviation data</p></div>
+<div><p class="lbl">Languages</p><p class="val">English · German (learning)</p></div>
+<div><p class="lbl">Stack</p><p class="val">Python · FastAPI · SQL · R</p></div>
+<div><p class="lbl">Status</p><p class="val" style="color:var(--or)">Ready to board</p></div>
+</div>
+<p class="cargo"><b>Cargo on board:</b> a flight arrival predictor trained on ~7,700 real Munich arrivals with weather data. It predicts touchdown time with a mean error of 5.4 min, 15% better than the usual-flight-time baseline.</p>
+</div>
+<style>
+.stub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:22px 28px 28px;border-top:2px dashed var(--line);position:relative}
+.stub::before,.stub::after{content:"";position:absolute;top:-14px;width:28px;height:28px;border-radius:50%;background:var(--sky)}
+.stub::before{left:-14px}.stub::after{right:-14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 14px;border-radius:12px;font:600 16px Inter,Arial,sans-serif;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;text-align:center}
+.btn.main{background:var(--or);border-color:var(--or);color:#10223a}
+.btn:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.note{grid-column:1/-1;margin:4px 0 0;font-size:14px;color:var(--soft);text-align:center}
+</style>
+<div class="stub">
+<a class="btn main" href="https://jeeljivani.github.io">Open my portfolio</a>
+<a class="btn" href="https://github.com/jeelJivani/Flight_delay_predictor">See the flight project</a>
+<a class="btn" href="tel:+491638091564">Call +49 163 8091564</a>
+<button class="btn" id="copy" type="button">Copy my contact</button>
+<p class="note" id="msg">Thanks for reviewing, Daphne. Hope to see you at the gate.</p>
+</div>
+</main>
+<script>
+{
+const b=document.getElementById('copy'),m=document.getElementById('msg');
+b.addEventListener('click',async()=>{
+const t='Jeel Jivani\nData & backend developer (working student)\nPhone: +49 163 8091564\nPortfolio: https://jeeljivani.github.io\nProject: https://github.com/jeelJivani/Flight_delay_predictor';
+try{await navigator.clipboard.writeText(t);b.textContent='Copied ✓';m.textContent='Contact details copied. Ready for take-off.'}
+catch(e){m.textContent='Copy blocked here. Phone: +49 163 8091564 · jeeljivani.github.io'}
+});
+}
+</script>
+</body>
+</html>
